@@ -1,0 +1,11 @@
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\bin\Debug\net8.0\FPTEventHub.Domain.deps.json
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\bin\Debug\net8.0\FPTEventHub.Domain.dll
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\bin\Debug\net8.0\FPTEventHub.Domain.pdb
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\obj\Debug\net8.0\FPTEventHub.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\obj\Debug\net8.0\FPTEventHub.Domain.AssemblyInfoInputs.cache
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\obj\Debug\net8.0\FPTEventHub.Domain.AssemblyInfo.cs
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\obj\Debug\net8.0\FPTEventHub.Domain.csproj.CoreCompileInputs.cache
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\obj\Debug\net8.0\FPTEventHub.Domain.dll
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\obj\Debug\net8.0\refint\FPTEventHub.Domain.dll
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\obj\Debug\net8.0\FPTEventHub.Domain.pdb
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Domain\obj\Debug\net8.0\ref\FPTEventHub.Domain.dll

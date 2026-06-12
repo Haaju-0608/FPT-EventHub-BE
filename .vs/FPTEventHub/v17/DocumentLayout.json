@@ -1,0 +1,624 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|FPTEventHub.Domain\\FPTEventHub.Domain.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.domain\\entities\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|FPTEventHub.Domain\\FPTEventHub.Domain.csproj|solutionrelative:fpteventhub.domain\\entities\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|FPTEventHub.Domain\\FPTEventHub.Domain.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.domain\\entities\\refreshtokenentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|FPTEventHub.Domain\\FPTEventHub.Domain.csproj|solutionrelative:fpteventhub.domain\\entities\\refreshtokenentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\implementations\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\implementations\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\implementations\\authserviceextended.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\implementations\\authserviceextended.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|FPTEventHub.API\\FPTEventHub.API.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.api\\controllers\\unifiedcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|FPTEventHub.API\\FPTEventHub.API.csproj|solutionrelative:fpteventhub.api\\controllers\\unifiedcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\dtos\\newdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\dtos\\newdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\dtos\\response\\responses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\dtos\\response\\responses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\dtos\\request\\requests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\dtos\\request\\requests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.repository\\implementations\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|solutionrelative:fpteventhub.repository\\implementations\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.repository\\implementations\\refreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|solutionrelative:fpteventhub.repository\\implementations\\refreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|FPTEventHub.Domain\\FPTEventHub.Domain.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.domain\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|FPTEventHub.Domain\\FPTEventHub.Domain.csproj|solutionrelative:fpteventhub.domain\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|FPTEventHub.API\\FPTEventHub.API.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|FPTEventHub.API\\FPTEventHub.API.csproj|solutionrelative:fpteventhub.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\implementations\\newservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\implementations\\newservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|FPTEventHub.API\\FPTEventHub.API.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.api\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|FPTEventHub.API\\FPTEventHub.API.csproj|solutionrelative:fpteventhub.api\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\implementations\\registrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\implementations\\registrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\implementations\\eventserviceextended.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\implementations\\eventserviceextended.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\implementations\\otherservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\implementations\\otherservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\implementations\\helperservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\implementations\\helperservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\interfaces\\iservicesextended.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\interfaces\\iservicesextended.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.service\\interfaces\\iservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|FPTEventHub.Service\\FPTEventHub.Service.csproj|solutionrelative:fpteventhub.service\\interfaces\\iservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.repository\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|solutionrelative:fpteventhub.repository\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.repository\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|solutionrelative:fpteventhub.repository\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.repository\\migrations\\20260525024235_addrefreshtokentable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|solutionrelative:fpteventhub.repository\\migrations\\20260525024235_addrefreshtokentable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.repository\\migrations\\20260524080821_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|solutionrelative:fpteventhub.repository\\migrations\\20260524080821_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.repository\\interfaces\\irepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|solutionrelative:fpteventhub.repository\\interfaces\\irepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.repository\\interfaces\\irefreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|solutionrelative:fpteventhub.repository\\interfaces\\irefreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|FPTEventHub.API\\FPTEventHub.API.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.api\\middlewares\\jwtblacklistmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|FPTEventHub.API\\FPTEventHub.API.csproj|solutionrelative:fpteventhub.api\\middlewares\\jwtblacklistmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|FPTEventHub.API\\FPTEventHub.API.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|FPTEventHub.API\\FPTEventHub.API.csproj|solutionrelative:fpteventhub.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.repository\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|solutionrelative:fpteventhub.repository\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|d:\\k\u00EC 7-fpt\\swd392new\\code\\claudeall\\fpteventhub\\fpteventhub.repository\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|FPTEventHub.Repository\\FPTEventHub.Repository.csproj|solutionrelative:fpteventhub.repository\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:27:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:21:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:23:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:24:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:26:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:21:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:25:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:28:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:30:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:29:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:28:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:27:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:29:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Domain\\Entities\\Entities.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Domain\\Entities\\Entities.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Domain\\Entities\\Entities.cs",
+              "RelativeToolTip": "FPTEventHub.Domain\\Entities\\Entities.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAA3wJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T05:42:31.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\Implementations\\AuthService.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAABsBAAAAAAAAAAAuwCQBAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:19:31.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Repositories.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Implementations\\Repositories.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Repository\\Implementations\\Repositories.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Implementations\\Repositories.cs",
+              "RelativeToolTip": "FPTEventHub.Repository\\Implementations\\Repositories.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAAA4wGAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T08:01:58.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Requests.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\DTOs\\Request\\Requests.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\DTOs\\Request\\Requests.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\DTOs\\Request\\Requests.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\DTOs\\Request\\Requests.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAADwvxkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:06:01.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Responses.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\DTOs\\Response\\Responses.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\DTOs\\Response\\Responses.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\DTOs\\Response\\Responses.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\DTOs\\Response\\Responses.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAiwAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:10:10.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NewDTOs.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\DTOs\\NewDTOs.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\DTOs\\NewDTOs.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\DTOs\\NewDTOs.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\DTOs\\NewDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:28:01.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthServiceExtended.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\AuthServiceExtended.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\Implementations\\AuthServiceExtended.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\AuthServiceExtended.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\Implementations\\AuthServiceExtended.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAuwNsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:19:05.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RefreshTokenEntity.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Domain\\Entities\\RefreshTokenEntity.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Domain\\Entities\\RefreshTokenEntity.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Domain\\Entities\\RefreshTokenEntity.cs",
+              "RelativeToolTip": "FPTEventHub.Domain\\Entities\\RefreshTokenEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:22:31.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnifiedControllers.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.API\\Controllers\\UnifiedControllers.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.API\\Controllers\\UnifiedControllers.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.API\\Controllers\\UnifiedControllers.cs",
+              "RelativeToolTip": "FPTEventHub.API\\Controllers\\UnifiedControllers.cs",
+              "ViewState": "AgIAAK0BAAAAAAAAAAAmwL0BAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:36:07.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\EventService.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\Implementations\\EventService.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\EventService.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\Implementations\\EventService.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAqwO8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:41:25.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RefreshTokenRepository.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Implementations\\RefreshTokenRepository.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Repository\\Implementations\\RefreshTokenRepository.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Implementations\\RefreshTokenRepository.cs",
+              "RelativeToolTip": "FPTEventHub.Repository\\Implementations\\RefreshTokenRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwDUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:29:18.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Domain\\Enums\\Enums.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Domain\\Enums\\Enums.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Domain\\Enums\\Enums.cs",
+              "RelativeToolTip": "FPTEventHub.Domain\\Enums\\Enums.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAiwDUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T05:50:43.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NewServices.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\NewServices.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\Implementations\\NewServices.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\NewServices.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\Implementations\\NewServices.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAewLwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:39:08.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.API\\Extensions\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.API\\Extensions\\ServiceExtensions.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.API\\Extensions\\ServiceExtensions.cs",
+              "RelativeToolTip": "FPTEventHub.API\\Extensions\\ServiceExtensions.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAEsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T08:04:40.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.API\\Program.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.API\\Program.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.API\\Program.cs",
+              "RelativeToolTip": "FPTEventHub.API\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwDUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T07:50:46.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EventServiceExtended.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\EventServiceExtended.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\Implementations\\EventServiceExtended.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\EventServiceExtended.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\Implementations\\EventServiceExtended.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwDkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:10:33.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegistrationService.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\RegistrationService.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\Implementations\\RegistrationService.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\RegistrationService.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\Implementations\\RegistrationService.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAAwM4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T02:22:03.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OtherServices.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\OtherServices.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\Implementations\\OtherServices.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\OtherServices.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\Implementations\\OtherServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T02:26:41.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HelperServices.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\HelperServices.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\Implementations\\HelperServices.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Implementations\\HelperServices.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\Implementations\\HelperServices.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAcwJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T02:27:13.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IServicesExtended.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Interfaces\\IServicesExtended.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\Interfaces\\IServicesExtended.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Interfaces\\IServicesExtended.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\Interfaces\\IServicesExtended.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAiwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T09:39:26.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IServices.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Interfaces\\IServices.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Service\\Interfaces\\IServices.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Service\\Interfaces\\IServices.cs",
+              "RelativeToolTip": "FPTEventHub.Service\\Interfaces\\IServices.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T07:52:05.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Repository\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "FPTEventHub.Repository\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAhwMkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T05:51:32.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260525024235_AddRefreshTokenTable.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Migrations\\20260525024235_AddRefreshTokenTable.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Repository\\Migrations\\20260525024235_AddRefreshTokenTable.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Migrations\\20260525024235_AddRefreshTokenTable.cs",
+              "RelativeToolTip": "FPTEventHub.Repository\\Migrations\\20260525024235_AddRefreshTokenTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T05:51:28.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260524080821_InitialCreate.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Migrations\\20260524080821_InitialCreate.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Repository\\Migrations\\20260524080821_InitialCreate.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Migrations\\20260524080821_InitialCreate.cs",
+              "RelativeToolTip": "FPTEventHub.Repository\\Migrations\\20260524080821_InitialCreate.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAhwH8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T05:51:19.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Repository\\AppDbContext.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\AppDbContext.cs",
+              "RelativeToolTip": "FPTEventHub.Repository\\AppDbContext.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAhwKgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T08:02:00.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IRefreshTokenRepository.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Interfaces\\IRefreshTokenRepository.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Repository\\Interfaces\\IRefreshTokenRepository.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Interfaces\\IRefreshTokenRepository.cs",
+              "RelativeToolTip": "FPTEventHub.Repository\\Interfaces\\IRefreshTokenRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:29:00.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IRepositories.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Interfaces\\IRepositories.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Repository\\Interfaces\\IRepositories.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\Interfaces\\IRepositories.cs",
+              "RelativeToolTip": "FPTEventHub.Repository\\Interfaces\\IRepositories.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAADcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:28:40.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "JwtBlacklistMiddleware.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.API\\Middlewares\\JwtBlacklistMiddleware.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.API\\Middlewares\\JwtBlacklistMiddleware.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.API\\Middlewares\\JwtBlacklistMiddleware.cs",
+              "RelativeToolTip": "FPTEventHub.API\\Middlewares\\JwtBlacklistMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T05:50:26.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.API\\appsettings.json",
+              "RelativeDocumentMoniker": "FPTEventHub.API\\appsettings.json",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.API\\appsettings.json",
+              "RelativeToolTip": "FPTEventHub.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T05:47:02.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Repository\\UnitOfWork\\IUnitOfWork.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeToolTip": "FPTEventHub.Repository\\UnitOfWork\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:26:20.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "FPTEventHub.Repository\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "D:\\K\u00EC 7-FPT\\SWD392New\\Code\\CLaudeAll\\FPTEventHub\\FPTEventHub.Repository\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "FPTEventHub.Repository\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswBIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:26:30.866Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 81,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

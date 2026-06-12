@@ -1,0 +1,17 @@
+2026-06-09 12:31:01.879 +07:00 [INF] 🚀 FPT Event Hub API starting on Development
+2026-06-09 12:31:01.960 +07:00 [INF] User profile is available. Using 'C:\Users\ADMIN\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-09 12:31:02.213 +07:00 [INF] Now listening on: https://localhost:64795
+2026-06-09 12:31:02.222 +07:00 [INF] Now listening on: http://localhost:64796
+2026-06-09 12:31:02.328 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-09 12:31:02.331 +07:00 [INF] Hosting environment: Development
+2026-06-09 12:31:02.333 +07:00 [INF] Content root path: D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.API
+2026-06-09 12:31:04.599 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/index.html - null null
+2026-06-09 12:31:05.059 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/index.html - 200 null text/html;charset=utf-8 462.537ms
+2026-06-09 12:31:05.392 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-09 12:31:05.396 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/_vs/browserLink - null null
+2026-06-09 12:31:05.399 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/index.js - null null
+2026-06-09 12:31:05.453 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 60.4657ms
+2026-06-09 12:31:05.476 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/index.js - 200 null application/javascript;charset=utf-8 77.9118ms
+2026-06-09 12:31:05.936 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/_vs/browserLink - 200 null text/javascript; charset=UTF-8 540.4149ms
+2026-06-09 12:31:06.539 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/swagger/v1/swagger.json - null null
+2026-06-09 12:31:06.769 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 229.4427ms

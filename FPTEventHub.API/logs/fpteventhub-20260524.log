@@ -1,0 +1,208 @@
+2026-05-24 15:00:45.358 +07:00 [FTL] Application terminated unexpectedly
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.API\Program.cs:line 31
+2026-05-24 15:08:20.189 +07:00 [FTL] Application terminated unexpectedly
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.API\Program.cs:line 31
+2026-05-24 15:12:15.330 +07:00 [INF] 🚀 FPT Event Hub API starting on Development
+2026-05-24 15:12:15.403 +07:00 [INF] User profile is available. Using 'C:\Users\ADMIN\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-24 15:12:15.578 +07:00 [INF] Now listening on: https://localhost:64795
+2026-05-24 15:12:15.581 +07:00 [INF] Now listening on: http://localhost:64796
+2026-05-24 15:12:15.584 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-24 15:12:15.586 +07:00 [INF] Hosting environment: Development
+2026-05-24 15:12:15.589 +07:00 [INF] Content root path: D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.API
+2026-05-24 15:13:19.243 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/ - null null
+2026-05-24 15:13:19.313 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/ - 301 0 null 72.3893ms
+2026-05-24 15:13:19.330 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/index.html - null null
+2026-05-24 15:13:19.423 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/index.html - 200 null text/html;charset=utf-8 91.4904ms
+2026-05-24 15:13:19.505 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/swagger-ui.css - null null
+2026-05-24 15:13:19.508 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/swagger-ui-standalone-preset.js - null null
+2026-05-24 15:13:19.508 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/swagger-ui-bundle.js - null null
+2026-05-24 15:13:19.508 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/index.css - null null
+2026-05-24 15:13:19.508 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/index.js - null null
+2026-05-24 15:13:19.541 +07:00 [INF] Sending file. Request path: '/index.css'. Physical path: 'N/A'
+2026-05-24 15:13:19.544 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/index.js - 200 null application/javascript;charset=utf-8 35.4485ms
+2026-05-24 15:13:19.547 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/index.css - 200 202 text/css 38.6729ms
+2026-05-24 15:13:19.565 +07:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-05-24 15:13:19.566 +07:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-05-24 15:13:19.572 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/swagger-ui.css - 200 152034 text/css 67.3366ms
+2026-05-24 15:13:19.573 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/swagger-ui-standalone-preset.js - 200 230293 text/javascript 64.8094ms
+2026-05-24 15:13:19.599 +07:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-05-24 15:13:19.603 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/swagger-ui-bundle.js - 200 1452753 text/javascript 95.29ms
+2026-05-24 15:13:19.773 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/swagger/v1/swagger.json - null null
+2026-05-24 15:13:19.810 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/favicon-32x32.png - null null
+2026-05-24 15:13:19.819 +07:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-05-24 15:13:19.824 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/favicon-32x32.png - 200 628 image/png 13.7445ms
+2026-05-24 15:13:20.072 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 299.5133ms
+2026-05-24 15:22:47.639 +07:00 [INF] Request starting HTTP/2 POST https://localhost:64795/api/v1/auth/google-sso - application/json 1159
+2026-05-24 15:22:47.750 +07:00 [INF] CORS policy execution successful.
+2026-05-24 15:22:47.899 +07:00 [INF] Executing endpoint 'FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API)'
+2026-05-24 15:22:47.986 +07:00 [INF] Route matched with {action = "GoogleSso", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GoogleSso(FPTEventHub.Service.DTOs.Request.GoogleSsoRequest) on controller FPTEventHub.API.Controllers.AuthController (FPTEventHub.API).
+2026-05-24 15:22:48.808 +07:00 [INF] Executing OkObjectResult, writing value of type 'FPTEventHub.Service.DTOs.Response.ApiResponse`1[[FPTEventHub.Service.DTOs.Response.AuthResponse, FPTEventHub.Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-24 15:22:48.855 +07:00 [INF] Executed action FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API) in 861.7832ms
+2026-05-24 15:22:48.858 +07:00 [INF] Executed endpoint 'FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API)'
+2026-05-24 15:22:48.863 +07:00 [INF] HTTP POST /api/v1/auth/google-sso responded 200 in 1129.0173 ms
+2026-05-24 15:22:48.870 +07:00 [INF] Request finished HTTP/2 POST https://localhost:64795/api/v1/auth/google-sso - 200 null application/json; charset=utf-8 1238.8666ms
+2026-05-24 15:23:50.968 +07:00 [INF] Request starting HTTP/2 POST https://localhost:64795/api/v1/auth/google-sso - application/json 1159
+2026-05-24 15:23:50.977 +07:00 [INF] CORS policy execution successful.
+2026-05-24 15:23:50.981 +07:00 [INF] Executing endpoint 'FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API)'
+2026-05-24 15:23:50.987 +07:00 [INF] Route matched with {action = "GoogleSso", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GoogleSso(FPTEventHub.Service.DTOs.Request.GoogleSsoRequest) on controller FPTEventHub.API.Controllers.AuthController (FPTEventHub.API).
+2026-05-24 15:23:51.017 +07:00 [INF] Executing OkObjectResult, writing value of type 'FPTEventHub.Service.DTOs.Response.ApiResponse`1[[FPTEventHub.Service.DTOs.Response.AuthResponse, FPTEventHub.Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-24 15:23:51.021 +07:00 [INF] Executed action FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API) in 25.5144ms
+2026-05-24 15:23:51.023 +07:00 [INF] Executed endpoint 'FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API)'
+2026-05-24 15:23:51.024 +07:00 [INF] HTTP POST /api/v1/auth/google-sso responded 200 in 48.1867 ms
+2026-05-24 15:23:51.027 +07:00 [INF] Request finished HTTP/2 POST https://localhost:64795/api/v1/auth/google-sso - 200 null application/json; charset=utf-8 59.001ms
+2026-05-24 15:23:52.379 +07:00 [INF] Request starting HTTP/2 POST https://localhost:64795/api/v1/auth/google-sso - application/json 1159
+2026-05-24 15:23:52.383 +07:00 [INF] CORS policy execution successful.
+2026-05-24 15:23:52.389 +07:00 [INF] Executing endpoint 'FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API)'
+2026-05-24 15:23:52.390 +07:00 [INF] Route matched with {action = "GoogleSso", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GoogleSso(FPTEventHub.Service.DTOs.Request.GoogleSsoRequest) on controller FPTEventHub.API.Controllers.AuthController (FPTEventHub.API).
+2026-05-24 15:23:52.407 +07:00 [INF] Executing OkObjectResult, writing value of type 'FPTEventHub.Service.DTOs.Response.ApiResponse`1[[FPTEventHub.Service.DTOs.Response.AuthResponse, FPTEventHub.Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-24 15:23:52.409 +07:00 [INF] Executed action FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API) in 12.1182ms
+2026-05-24 15:23:52.411 +07:00 [INF] Executed endpoint 'FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API)'
+2026-05-24 15:23:52.413 +07:00 [INF] HTTP POST /api/v1/auth/google-sso responded 200 in 29.8355 ms
+2026-05-24 15:23:52.416 +07:00 [INF] Request finished HTTP/2 POST https://localhost:64795/api/v1/auth/google-sso - 200 null application/json; charset=utf-8 37.1517ms
+2026-05-24 15:39:25.333 +07:00 [INF] Application is shutting down...
+2026-05-24 15:39:43.911 +07:00 [INF] 🚀 FPT Event Hub API starting on Development
+2026-05-24 15:39:43.976 +07:00 [INF] User profile is available. Using 'C:\Users\ADMIN\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-24 15:39:44.196 +07:00 [INF] Now listening on: https://localhost:64795
+2026-05-24 15:39:44.197 +07:00 [INF] Now listening on: http://localhost:64796
+2026-05-24 15:39:44.241 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-24 15:39:44.242 +07:00 [INF] Hosting environment: Development
+2026-05-24 15:39:44.243 +07:00 [INF] Content root path: D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.API
+2026-05-24 15:39:46.742 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/index.html - null null
+2026-05-24 15:39:47.105 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/index.html - 200 null text/html;charset=utf-8 364.5683ms
+2026-05-24 15:39:47.222 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-24 15:39:47.222 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/index.js - null null
+2026-05-24 15:39:47.222 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/_vs/browserLink - null null
+2026-05-24 15:39:47.243 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/index.js - 200 null application/javascript;charset=utf-8 21.0394ms
+2026-05-24 15:39:47.250 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 28.492ms
+2026-05-24 15:39:47.362 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/_vs/browserLink - 200 null text/javascript; charset=UTF-8 140.2455ms
+2026-05-24 15:39:47.523 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/swagger/v1/swagger.json - null null
+2026-05-24 15:39:47.579 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 55.4542ms
+2026-05-24 15:40:28.913 +07:00 [INF] Request starting HTTP/2 POST https://localhost:64795/api/v1/auth/google-sso - application/json 1159
+2026-05-24 15:40:28.961 +07:00 [INF] CORS policy execution successful.
+2026-05-24 15:40:29.019 +07:00 [INF] Executing endpoint 'FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API)'
+2026-05-24 15:40:29.087 +07:00 [INF] Route matched with {action = "GoogleSso", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GoogleSso(FPTEventHub.Service.DTOs.Request.GoogleSsoRequest) on controller FPTEventHub.API.Controllers.AuthController (FPTEventHub.API).
+2026-05-24 15:40:31.215 +07:00 [WRN] The property 'FaceProfile.FaceVector' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2026-05-24 15:40:31.285 +07:00 [WRN] The 'CheckinMethod' property 'CheckinMethod' on entity type 'Event' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'Face', since this is the CLR default for the 'CheckinMethod' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+2026-05-24 15:40:32.378 +07:00 [INF] Executed DbCommand (85ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u.user_id, u.avatar_url, u.created_at, u.email, u.full_name, u.is_active, u.password_hash, u.role, u.updated_at
+FROM users AS u
+WHERE u.email = @__email_0
+LIMIT 1
+2026-05-24 15:40:32.768 +07:00 [INF] Executed DbCommand (22ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?', @p6='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO users (avatar_url, created_at, email, full_name, password_hash, role, updated_at)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING user_id, is_active;
+2026-05-24 15:40:32.943 +07:00 [INF] Executed DbCommand (14ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?', @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO students (blacklist_reason, blacklisted_at, campus, class_name, major, student_code, user_id)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING student_id, is_blacklisted;
+2026-05-24 15:40:33.093 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT u.user_id, u.avatar_url, u.created_at, u.email, u.full_name, u.is_active, u.password_hash, u.role, u.updated_at, s.student_id, s.blacklist_reason, s.blacklisted_at, s.campus, s.class_name, s.is_blacklisted, s.major, s.student_code, s.user_id
+FROM users AS u
+LEFT JOIN students AS s ON u.user_id = s.user_id
+WHERE u.user_id = @__userId_0
+LIMIT 1
+2026-05-24 15:40:33.111 +07:00 [INF] Executing OkObjectResult, writing value of type 'FPTEventHub.Service.DTOs.Response.ApiResponse`1[[FPTEventHub.Service.DTOs.Response.AuthResponse, FPTEventHub.Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-24 15:40:33.158 +07:00 [INF] Executed action FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API) in 4039.8749ms
+2026-05-24 15:40:33.163 +07:00 [INF] Executed endpoint 'FPTEventHub.API.Controllers.AuthController.GoogleSso (FPTEventHub.API)'
+2026-05-24 15:40:33.173 +07:00 [INF] HTTP POST /api/v1/auth/google-sso responded 200 in 4218.4606 ms
+2026-05-24 15:40:33.189 +07:00 [INF] Request finished HTTP/2 POST https://localhost:64795/api/v1/auth/google-sso - 200 null application/json; charset=utf-8 4276.5715ms
+2026-05-24 15:42:44.423 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/api/v1/admin/accounts?page=1&size=20 - null null
+2026-05-24 15:42:44.557 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-05-24 15:42:44.566 +07:00 [INF] AuthenticationScheme: Bearer was forbidden.
+2026-05-24 15:42:44.570 +07:00 [INF] HTTP GET /api/v1/admin/accounts responded 403 in 138.7960 ms
+2026-05-24 15:42:44.573 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/api/v1/admin/accounts?page=1&size=20 - 403 0 null 150.1435ms
+2026-05-24 15:42:49.612 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/api/v1/admin/accounts?page=1&size=20&role=1 - null null
+2026-05-24 15:42:49.644 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-05-24 15:42:49.651 +07:00 [INF] AuthenticationScheme: Bearer was forbidden.
+2026-05-24 15:42:49.655 +07:00 [INF] HTTP GET /api/v1/admin/accounts responded 403 in 22.0496 ms
+2026-05-24 15:42:49.658 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/api/v1/admin/accounts?page=1&size=20&role=1 - 403 0 null 46.0568ms
+2026-05-24 15:43:07.511 +07:00 [INF] Request starting HTTP/2 POST https://localhost:64795/api/v1/checkin/session - application/json 1
+2026-05-24 15:43:07.536 +07:00 [INF] CORS policy execution successful.
+2026-05-24 15:43:07.555 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Organizer)
+2026-05-24 15:43:07.561 +07:00 [INF] AuthenticationScheme: Bearer was forbidden.
+2026-05-24 15:43:07.566 +07:00 [INF] HTTP POST /api/v1/checkin/session responded 403 in 31.0291 ms
+2026-05-24 15:43:07.573 +07:00 [INF] Request finished HTTP/2 POST https://localhost:64795/api/v1/checkin/session - 403 0 null 61.2264ms
+2026-05-24 15:43:21.776 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/api/v1/users/profile - null null
+2026-05-24 15:43:21.784 +07:00 [INF] Executing endpoint 'FPTEventHub.API.Controllers.UserController.GetProfile (FPTEventHub.API)'
+2026-05-24 15:43:21.801 +07:00 [INF] Route matched with {action = "GetProfile", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProfile() on controller FPTEventHub.API.Controllers.UserController (FPTEventHub.API).
+2026-05-24 15:43:21.967 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT u.user_id, u.avatar_url, u.created_at, u.email, u.full_name, u.is_active, u.password_hash, u.role, u.updated_at, s.student_id, s.blacklist_reason, s.blacklisted_at, s.campus, s.class_name, s.is_blacklisted, s.major, s.student_code, s.user_id
+FROM users AS u
+LEFT JOIN students AS s ON u.user_id = s.user_id
+WHERE u.user_id = @__userId_0
+LIMIT 1
+2026-05-24 15:43:22.004 +07:00 [INF] Executing OkObjectResult, writing value of type 'FPTEventHub.Service.DTOs.Response.ApiResponse`1[[FPTEventHub.Service.DTOs.Response.UserProfileResponse, FPTEventHub.Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-24 15:43:22.015 +07:00 [INF] Executed action FPTEventHub.API.Controllers.UserController.GetProfile (FPTEventHub.API) in 209.3591ms
+2026-05-24 15:43:22.022 +07:00 [INF] Executed endpoint 'FPTEventHub.API.Controllers.UserController.GetProfile (FPTEventHub.API)'
+2026-05-24 15:43:22.026 +07:00 [INF] HTTP GET /api/v1/users/profile responded 200 in 244.0922 ms
+2026-05-24 15:43:22.033 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/api/v1/users/profile - 200 null application/json; charset=utf-8 256.957ms
+2026-05-24 15:43:33.706 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/api/v1/users/notifications?unreadOnly=false - null null
+2026-05-24 15:43:33.712 +07:00 [INF] Executing endpoint 'FPTEventHub.API.Controllers.UserController.GetNotifications (FPTEventHub.API)'
+2026-05-24 15:43:33.725 +07:00 [INF] Route matched with {action = "GetNotifications", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetNotifications(Boolean) on controller FPTEventHub.API.Controllers.UserController (FPTEventHub.API).
+2026-05-24 15:43:33.809 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT n.notification_id, n.body, n.event_id, n.is_read, n.sent_at, n.title, n.type, n.user_id
+FROM notifications AS n
+WHERE n.user_id = @__userId_0
+ORDER BY n.sent_at DESC
+2026-05-24 15:43:33.818 +07:00 [INF] Executing OkObjectResult, writing value of type 'FPTEventHub.Service.DTOs.Response.ApiResponse`1[[FPTEventHub.Service.DTOs.Response.PagedResponse`1[[FPTEventHub.Service.DTOs.Response.NotificationResponse, FPTEventHub.Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], FPTEventHub.Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-24 15:43:33.858 +07:00 [INF] Executed action FPTEventHub.API.Controllers.UserController.GetNotifications (FPTEventHub.API) in 127.7511ms
+2026-05-24 15:43:33.865 +07:00 [INF] Executed endpoint 'FPTEventHub.API.Controllers.UserController.GetNotifications (FPTEventHub.API)'
+2026-05-24 15:43:33.869 +07:00 [INF] HTTP GET /api/v1/users/notifications responded 200 in 157.7482 ms
+2026-05-24 15:43:33.876 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/api/v1/users/notifications?unreadOnly=false - 200 null application/json; charset=utf-8 169.5079ms
+2026-05-24 15:43:37.972 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/api/v1/users/notifications?unreadOnly=true - null null
+2026-05-24 15:43:37.979 +07:00 [INF] Executing endpoint 'FPTEventHub.API.Controllers.UserController.GetNotifications (FPTEventHub.API)'
+2026-05-24 15:43:37.982 +07:00 [INF] Route matched with {action = "GetNotifications", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetNotifications(Boolean) on controller FPTEventHub.API.Controllers.UserController (FPTEventHub.API).
+2026-05-24 15:43:38.020 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT n.notification_id, n.body, n.event_id, n.is_read, n.sent_at, n.title, n.type, n.user_id
+FROM notifications AS n
+WHERE n.user_id = @__userId_0 AND NOT (n.is_read)
+ORDER BY n.sent_at DESC
+2026-05-24 15:43:38.028 +07:00 [INF] Executing OkObjectResult, writing value of type 'FPTEventHub.Service.DTOs.Response.ApiResponse`1[[FPTEventHub.Service.DTOs.Response.PagedResponse`1[[FPTEventHub.Service.DTOs.Response.NotificationResponse, FPTEventHub.Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], FPTEventHub.Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-24 15:43:38.033 +07:00 [INF] Executed action FPTEventHub.API.Controllers.UserController.GetNotifications (FPTEventHub.API) in 48.3861ms
+2026-05-24 15:43:38.038 +07:00 [INF] Executed endpoint 'FPTEventHub.API.Controllers.UserController.GetNotifications (FPTEventHub.API)'
+2026-05-24 15:43:38.042 +07:00 [INF] HTTP GET /api/v1/users/notifications responded 200 in 64.8696 ms
+2026-05-24 15:43:38.045 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/api/v1/users/notifications?unreadOnly=true - 200 null application/json; charset=utf-8 73.3991ms
+2026-05-24 15:44:13.070 +07:00 [INF] Request starting HTTP/2 POST https://localhost:64795/api/v1/auth/logout - null 0
+2026-05-24 15:44:13.075 +07:00 [INF] CORS policy execution successful.
+2026-05-24 15:44:13.077 +07:00 [INF] Executing endpoint 'FPTEventHub.API.Controllers.AuthController.Logout (FPTEventHub.API)'
+2026-05-24 15:44:13.088 +07:00 [INF] Route matched with {action = "Logout", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller FPTEventHub.API.Controllers.AuthController (FPTEventHub.API).
+2026-05-24 15:44:13.097 +07:00 [INF] Executing OkObjectResult, writing value of type 'FPTEventHub.Service.DTOs.Response.ApiResponse`1[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-24 15:44:13.105 +07:00 [INF] Executed action FPTEventHub.API.Controllers.AuthController.Logout (FPTEventHub.API) in 12.673ms
+2026-05-24 15:44:13.108 +07:00 [INF] Executed endpoint 'FPTEventHub.API.Controllers.AuthController.Logout (FPTEventHub.API)'
+2026-05-24 15:44:13.110 +07:00 [INF] HTTP POST /api/v1/auth/logout responded 200 in 34.6330 ms
+2026-05-24 15:44:13.113 +07:00 [INF] Request finished HTTP/2 POST https://localhost:64795/api/v1/auth/logout - 200 null application/json; charset=utf-8 43.1612ms
+2026-05-24 19:40:53.878 +07:00 [INF] 🚀 FPT Event Hub API starting on Development
+2026-05-24 19:40:53.935 +07:00 [INF] User profile is available. Using 'C:\Users\ADMIN\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-24 19:40:54.108 +07:00 [INF] Now listening on: https://localhost:64795
+2026-05-24 19:40:54.109 +07:00 [INF] Now listening on: http://localhost:64796
+2026-05-24 19:40:54.156 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-24 19:40:54.159 +07:00 [INF] Hosting environment: Development
+2026-05-24 19:40:54.160 +07:00 [INF] Content root path: D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.API
+2026-05-24 19:40:56.618 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/index.html - null null
+2026-05-24 19:40:57.057 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/index.html - 200 null text/html;charset=utf-8 442.0561ms
+2026-05-24 19:40:57.161 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-24 19:40:57.161 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/index.js - null null
+2026-05-24 19:40:57.164 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/_vs/browserLink - null null
+2026-05-24 19:40:57.188 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/index.js - 200 null application/javascript;charset=utf-8 26.3416ms
+2026-05-24 19:40:57.195 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 33.8633ms
+2026-05-24 19:40:57.346 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/_vs/browserLink - 200 null text/javascript; charset=UTF-8 182.494ms
+2026-05-24 19:40:57.401 +07:00 [INF] Request starting HTTP/2 GET https://localhost:64795/swagger/v1/swagger.json - null null
+2026-05-24 19:40:57.549 +07:00 [INF] Request finished HTTP/2 GET https://localhost:64795/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 147.6591ms

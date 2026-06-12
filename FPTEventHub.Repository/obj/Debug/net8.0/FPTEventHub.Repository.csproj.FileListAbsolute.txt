@@ -1,0 +1,17 @@
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\bin\Debug\net8.0\FPTEventHub.Repository.deps.json
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\bin\Debug\net8.0\FPTEventHub.Repository.runtimeconfig.json
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\bin\Debug\net8.0\FPTEventHub.Repository.dll
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\bin\Debug\net8.0\FPTEventHub.Repository.pdb
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\bin\Debug\net8.0\FPTEventHub.Domain.dll
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\bin\Debug\net8.0\FPTEventHub.Domain.pdb
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\FPTEventHub.Repository.csproj.AssemblyReference.cache
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\FPTEventHub.Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\FPTEventHub.Repository.AssemblyInfoInputs.cache
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\FPTEventHub.Repository.AssemblyInfo.cs
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\FPTEventHub.Repository.csproj.CoreCompileInputs.cache
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\FPTEvent.E0CCF1F5.Up2Date
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\FPTEventHub.Repository.dll
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\refint\FPTEventHub.Repository.dll
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\FPTEventHub.Repository.pdb
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\FPTEventHub.Repository.genruntimeconfig.cache
+D:\Kì 7-FPT\SWD392New\Code\CLaudeAll\FPTEventHub\FPTEventHub.Repository\obj\Debug\net8.0\ref\FPTEventHub.Repository.dll
